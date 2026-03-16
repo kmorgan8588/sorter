@@ -1,0 +1,23 @@
+{
+  "name": "sorter_problem",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/kmorgan8588/sorter#readme",
+  "bugs": {
+    "url": "https://github.com/kmorgan8588/sorter/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kmorgan8588/sorter.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "vitest"
+  },
+  "devDependencies": {
+    "vitest": "^4.1.0"
+  }
+}
